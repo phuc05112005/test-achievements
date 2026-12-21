@@ -1,2 +1,2 @@
 # test-achievements
-HELLO
+HELLO WORLD
